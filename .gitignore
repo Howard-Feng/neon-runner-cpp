@@ -1,0 +1,23 @@
+# 构建目录
+build/
+cmake-build-*/
+out/
+
+# 编译产物
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# 运行时生成
+neon-runner-best.txt
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
